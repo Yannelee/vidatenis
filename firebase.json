@@ -1,0 +1,14 @@
+{
+  "functions": { "source": ".output/server" },
+  "hosting": {
+    "public": ".output/public",
+    "site": "vt-web-b0b24",
+    "cleanUrls": true,
+    "rewrites": [{ "source": "**", "function": "server" }],   
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
